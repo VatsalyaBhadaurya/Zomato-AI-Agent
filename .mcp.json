@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zomato": {
+      "type": "remote",
+      "url": "https://mcp-server.zomato.com/mcp"
+    }
+  }
+}
